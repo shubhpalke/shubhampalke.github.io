@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#08060d">
+  <meta name="theme-color" content="#0b0f14">
   <meta name="description" content="Shubham Palke — QA Automation Engineer and SDET specializing in Java, Selenium, Playwright, TestNG and API testing.">
   <meta name="keywords" content="Shubham Palke, SDET, QA Automation Engineer, Java, Selenium, Playwright, TestNG, API Testing, REST Assured">
   <meta property="og:title" content="Shubham Palke | QA Automation Engineer">
@@ -321,6 +321,141 @@
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* Clean, professional dark portfolio */
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f14;
+      --bg-soft: #10161d;
+      --surface: #111820;
+      --surface-solid: #111820;
+      --surface-hover: #18222d;
+      --purple: #539bf5;
+      --purple-bright: #79b8ff;
+      --pink: #79b8ff;
+      --text: #e6edf3;
+      --muted: #a7b1bc;
+      --subtle: #7d8996;
+      --border: #263341;
+      --glow: 0 8px 24px rgba(0,0,0,.18);
+      --radius: 12px;
+      --max-width: 1120px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: #0b0f14;
+      color: #e6edf3;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    body::before { display: none; }
+    .site-header {
+      background: rgba(11,15,20,.96);
+      border-bottom: 1px solid #263341;
+      backdrop-filter: blur(12px);
+    }
+    .site-header.scrolled { background: rgba(11,15,20,.98); box-shadow: 0 4px 18px rgba(0,0,0,.18); }
+    .logo { color: #79b8ff; }
+    .logo-mark {
+      width: 36px; height: 36px; border-radius: 9px;
+      background: #111820; border: 1px solid #34465a; box-shadow: none;
+    }
+    .nav-links { gap: clamp(14px,2vw,25px); }
+    .nav-links a { color: #b4bec9; font-size: .88rem; }
+    .nav-links a:hover, .nav-links a.active { color: #79b8ff; }
+    .nav-cta { color: #79b8ff !important; border-color: #34465a; }
+    .menu-toggle { background: #111820; border-color: #34465a; }
+    .eyebrow { color: #79b8ff; letter-spacing: .13em; }
+    .eyebrow::before { background: #539bf5; }
+    .section-title span, .gradient-text {
+      background: none; color: #79b8ff; -webkit-text-fill-color: #79b8ff;
+    }
+    .section-subtitle, .hero-content > p { color: #a7b1bc; }
+    .availability {
+      color: #c9d1d9; background: #111820;
+      border: 1px solid #2d4939; border-radius: 7px;
+    }
+    .availability-dot { background: #3fb950; box-shadow: none; }
+    .hero-small, .tech-line { color: #79b8ff; }
+    .hero-content h2 { color: #c9d1d9; }
+    .hero-content h1 { letter-spacing: -.065em; }
+    .btn { border-radius: 7px; min-height: 45px; }
+    .btn-primary {
+      color: #fff; background: #2878d0; border: 1px solid #2878d0; box-shadow: none;
+    }
+    .btn-primary:hover { background: #388bfd; }
+    .btn-secondary { color: #c9d1d9; background: #111820; border-color: #34465a; }
+    .btn-secondary:hover { color: #79b8ff; background: #18222d; border-color: #539bf5; }
+    .hero-visual { min-height: 0; }
+    .profile-panel {
+      display: block; width: min(100%,390px); min-height: 0;
+      margin: 0 auto; padding: 32px;
+      border: 1px solid #263341; border-radius: 14px;
+      background: #111820; box-shadow: 0 18px 42px rgba(0,0,0,.18);
+    }
+    .profile-avatar {
+      width: 62px; height: 62px; display:grid; place-items:center;
+      margin-bottom: 23px; border-radius: 12px;
+      background: #182b40; border: 1px solid #345577;
+      color: #9acbff; font: 700 1.55rem "Space Grotesk",sans-serif;
+    }
+    .profile-label { color:#79b8ff; font-size:.7rem; font-weight:700; letter-spacing:.13em; }
+    .profile-panel h3 {
+      margin: 8px 0 10px; color:#e6edf3;
+      font:600 1.55rem/1.25 "Space Grotesk",sans-serif; letter-spacing:-.035em;
+    }
+    .profile-description { color:#a7b1bc; font-size:.88rem; line-height:1.6; }
+    .profile-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:21px; }
+    .profile-tags span {
+      padding:5px 9px; color:#c9d1d9; background:#0b0f14;
+      border:1px solid #263341; border-radius:6px; font-size:.74rem;
+    }
+    .profile-divider { height:1px; margin:23px 0 15px; background:#263341; }
+    .profile-footer { color:#a7b1bc; font-size:.78rem; }
+    .profile-dot { display:inline-block; width:7px; height:7px; margin-right:8px; border-radius:50%; background:#3fb950; }
+    #about, #experience, #resume {
+      background: #0e141b; border-block: 1px solid #202b36;
+    }
+    .about-card, .skill-card, .project-card, .resume-panel {
+      background: #111820; border: 1px solid #263341; box-shadow: none;
+    }
+    .about-card p, .skill-card p, .experience-item p, .project-card p,
+    .resume-panel p, .contact-container > p { color: #a7b1bc; }
+    .about-card strong, .skill-card h3, .project-card h3 { color: #e6edf3; }
+    .stat { background:#0b0f14; border:1px solid #263341; border-radius:8px; }
+    .stat strong, .company { color:#79b8ff; }
+    .stat span, .duration { color:#7d8996; }
+    .card-icon {
+      color:#79b8ff; background:#182b40; border:1px solid #2c4967; border-radius:9px;
+    }
+    .skill-card::before, .project-card::before { background:#539bf5; }
+    .skill-card:hover, .project-card:hover {
+      transform:translateY(-3px); border-color:#456b91; box-shadow:0 8px 22px rgba(0,0,0,.16);
+    }
+    .experience-item { border-left-color:#34465a; }
+    .experience-item::before { background:#539bf5; box-shadow:0 0 0 4px rgba(83,155,245,.12); }
+    .project-tech { color:#79b8ff; }
+    .resume-panel { background:#111820; }
+    .resume-icon { color:#79b8ff; }
+    .contact-link { color:#c9d1d9; background:#111820; border-color:#34465a; border-radius:7px; }
+    .contact-link:hover { color:#79b8ff; border-color:#539bf5; background:#18222d; }
+    footer { color:#7d8996; border-top-color:#263341; background:#0b0f14; }
+    footer span { color:#79b8ff; }
+    .back-to-top { color:#79b8ff; background:#111820; border-color:#34465a; box-shadow:none; }
+    :focus-visible { outline:2px solid #539bf5; outline-offset:4px; }
+    @media (max-width:900px) {
+      .hero-grid { grid-template-columns:1fr; gap:36px; }
+      .profile-panel { width:min(100%,560px); }
+    }
+    @media (max-width:700px) {
+      .nav-links { background:#0b0f14; border-bottom-color:#263341; }
+      .profile-panel { padding:25px; }
+      .hero-visual { margin-top:0; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .reveal { opacity:1; transform:none; }
+    }
+
   </style>
 </head>
 
@@ -359,15 +494,17 @@
             <a href="https://github.com/shubhpalke" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           </div>
         </div>
-        <div class="hero-visual" aria-label="QA automation technology illustration">
-          <div class="orbit">
-            <span class="orbit-tag tag-java">Java</span>
-            <span class="orbit-tag tag-playwright">Playwright</span>
-            <span class="orbit-tag tag-api">REST API</span>
-            <span class="orbit-tag tag-selenium">Selenium</span>
-            <div class="orbit-core">SP</div>
+        <aside class="hero-visual profile-panel" aria-label="Professional profile summary">
+          <div class="profile-avatar">SP</div>
+          <p class="profile-label">QA AUTOMATION ENGINEER</p>
+          <h3>Building quality into every release.</h3>
+          <p class="profile-description">UI automation · API testing · Framework development</p>
+          <div class="profile-tags">
+            <span>Java</span><span>Selenium</span><span>Playwright</span><span>REST Assured</span><span>TestNG</span>
           </div>
-        </div>
+          <div class="profile-divider"></div>
+          <div class="profile-footer"><span class="profile-dot"></span> Open to SDET opportunities</div>
+        </aside>
       </div>
       <div class="scroll-cue" aria-hidden="true">Scroll to explore ↓</div>
     </section>
